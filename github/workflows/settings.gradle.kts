@@ -1,0 +1,1 @@
+pluginManagement { repositories { google() mavenCentral() gradlePluginPortal() } } dependencyResolutionManagement { repositories { google() mavenCentral() } } rootProject.name = "nikai-launcher" include(":app")
